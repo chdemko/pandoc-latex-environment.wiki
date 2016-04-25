@@ -10,7 +10,7 @@ latex-environment:
 <div class="class2 class1">content</div>
 ~~~
 
-will be rendered in LaTeX formatting as
+will be rendered in LaTeX format as
 
 ~~~  
 \begin{test}
