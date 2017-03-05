@@ -4,7 +4,7 @@ Thus,
 
 ~~~
 ---                           
-latex-environment:
+pandoc-latex-environment:
   test: [class1, class2]
 ---
 <div class="class2 class1">content</div>
